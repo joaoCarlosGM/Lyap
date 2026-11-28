@@ -32,3 +32,9 @@ Backup antes de migração, aplicar mudanças compatíveis, verificar smoke test
 
 ## Documentos relacionados
 [Escopo](BETA1_SCOPE.md) · [Roadmap](BETA1_ROADMAP.md) · [Homologação](BETA1_HOMOLOGATION.md)
+
+## Gates adicionais de homologação imersiva
+- [ ] IH01–IH09 conforme [Homologação imersiva](BETA1_IMMERSIVE_HOMOLOGATION.md), incluindo jornada manual do administrador e aluno, persistência após restart e isolamento dos testes.
+- [ ] Comandos WSL funcionais conforme [contrato local](BETA1_LOCAL_WSL.md).
+- [ ] Paridade e procedimento de promoção verificados conforme [promoção de ambiente](BETA1_ENVIRONMENT_PROMOTION.md).
+Não considerar fixture como revisão científica de conteúdo real.

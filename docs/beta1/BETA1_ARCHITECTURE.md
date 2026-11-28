@@ -38,3 +38,6 @@ Dev local Supabase CLI/Docker; produção free separada. Variáveis públicas VI
 
 ## Documentos relacionados
 [Escopo](BETA1_SCOPE.md) · [Roadmap](BETA1_ROADMAP.md) · [Homologação](BETA1_HOMOLOGATION.md)
+
+## Paridade e ambiente local obrigatório
+Adotar [contrato WSL](BETA1_LOCAL_WSL.md), [homologação imersiva](BETA1_IMMERSIVE_HOMOLOGATION.md) e [promoção](BETA1_ENVIRONMENT_PROMOTION.md). Instância Supabase local real com fixtures persistentes, mesma aplicação e mesmas migrations de produção. Seleção explícita por ambiente, sem fallback remoto nem reset automático.

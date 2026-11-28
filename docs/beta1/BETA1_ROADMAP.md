@@ -31,3 +31,6 @@ Pyodide com bibliotecas e isolamento; React Flow + solver; MuJoCo WASM no Pages;
 
 ## Documentos relacionados
 [Escopo](BETA1_SCOPE.md) · [Roadmap](BETA1_ROADMAP.md) · [Homologação](BETA1_HOMOLOGATION.md)
+
+## Gates operacionais adicionais
+B1-01: setup WSL, comandos e readiness inicial; B1-02: Supabase real, seed idempotente, MFA admin e instância E2E isolada; B1-04/05/06/07: fluxo admin cria atividade/conteúdo e aluno conclui com gate real; B1-16: IH01–IH09 e revisão manual. Consultar [WSL](BETA1_LOCAL_WSL.md), [homologação imersiva](BETA1_IMMERSIVE_HOMOLOGATION.md) e [promoção](BETA1_ENVIRONMENT_PROMOTION.md). Não adiar a infraestrutura de testes até o final.

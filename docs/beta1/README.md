@@ -17,3 +17,8 @@ Baseline de especificação. Leia na ordem abaixo; nenhuma funcionalidade está 
 
 ## UI/UX
 [Especificações detalhadas e concepts](../design/README.md) · [Aceite visual](../design/BETA1_UI_ACCEPTANCE.md).
+
+## Ambiente local e homologação imersiva
+- [WSL e comandos](BETA1_LOCAL_WSL.md)
+- [Homologação imersiva](BETA1_IMMERSIVE_HOMOLOGATION.md)
+- [Promoção de ambiente](BETA1_ENVIRONMENT_PROMOTION.md)
