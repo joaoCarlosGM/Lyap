@@ -38,3 +38,10 @@ Backup antes de migração, aplicar mudanças compatíveis, verificar smoke test
 - [ ] Comandos WSL funcionais conforme [contrato local](BETA1_LOCAL_WSL.md).
 - [ ] Paridade e procedimento de promoção verificados conforme [promoção de ambiente](BETA1_ENVIRONMENT_PROMOTION.md).
 Não considerar fixture como revisão científica de conteúdo real.
+
+## Gates contínuos adicionais
+- [ ] BA01–BA17 aplicáveis, auditoria do SHA candidato e nenhum gate crítico ausente.
+- [ ] V01–V07, comparação visual e aprovação humana.
+- [ ] Bancada técnica admin autorizada, auditada e isolada de competências do aluno; atividade PID real com validação de evidências.
+Consultar [backend](BETA1_BACKEND_AUDIT.md) e [visual](../design/VISUAL_HOMOLOGATION.md).
+

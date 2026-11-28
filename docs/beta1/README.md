@@ -22,3 +22,9 @@ Baseline de especificação. Leia na ordem abaixo; nenhuma funcionalidade está 
 - [WSL e comandos](BETA1_LOCAL_WSL.md)
 - [Homologação imersiva](BETA1_IMMERSIVE_HOMOLOGATION.md)
 - [Promoção de ambiente](BETA1_ENVIRONMENT_PROMOTION.md)
+
+## Plano mestre e auditoria
+- [Plano mestre de implementação](BETA1_IMPLEMENTATION_MASTER_PLAN.md)
+- [Auditoria backend e regressão](BETA1_BACKEND_AUDIT.md)
+- [Contrato de fidelidade visual](../design/VISUAL_FIDELITY_CONTRACT.md)
+

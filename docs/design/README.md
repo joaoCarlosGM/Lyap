@@ -31,3 +31,10 @@ Importação B1-00 concluída no repositório com os 18 PNGs originais conferido
 - [Landing/login experimentais](screens/PUBLIC_AUTH.md)
 - [Telas de apoio](screens/SUPPORTING_SCREENS.md)
 
+
+## Contratos de implementação e revisão
+- [Fidelidade visual](VISUAL_FIDELITY_CONTRACT.md)
+- [Design Lab](DESIGN_LAB_SPECIFICATION.md)
+- [Regressão visual](VISUAL_REGRESSION_TESTS.md)
+- [Homologação visual](VISUAL_HOMOLOGATION.md)
+

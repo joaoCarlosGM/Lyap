@@ -32,3 +32,7 @@ Não usar supabase db reset no startup diário. Aplicar migrations locais penden
 
 ## Aceite B1-01/B1-02
 Setup reproduzível em WSL limpo com pré-requisitos; uma linha inicia e apresenta readiness; restart preserva registros criados pela UI; stop não afeta terceiros; falha de Docker/porta/migration tem diagnóstico; guardas impedem operação remota; E2E não modifica banco manual.
+
+## Comandos adicionais obrigatórios
+npm run lyap:design (galeria local); npm run lyap:visual (regressão visual isolada); npm run lyap:test:backend (DB/API/Auth/RLS); npm run lyap:audit (gate agregado); npm run lyap:review (relatórios). Contratos em [auditoria backend](BETA1_BACKEND_AUDIT.md) e [Design Lab](../design/DESIGN_LAB_SPECIFICATION.md). Não resetar banco manual; resultados obrigatórios ausentes falham gate quando ativo.
+

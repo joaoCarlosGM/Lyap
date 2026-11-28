@@ -21,3 +21,7 @@ Erro RMS, erro final, pico, sobressinal quando referência permite, acomodação
 
 ## Documentos relacionados
 [Escopo](BETA1_SCOPE.md) · [Roadmap](BETA1_ROADMAP.md) · [Homologação](BETA1_HOMOLOGATION.md)
+
+## Bancada técnica e atividade PID
+Administrador autorizado com MFA pode usar capacidades implementadas em bancada técnica auditada sem adquirir ou conceder competências acadêmicas. Preview estudante é somente representação de permissões, sem impersonação ou alteração de registros. Atividade administrativa pode vincular planta, referência, limites, parâmetros permitidos, métricas (erro, sobressinal, acomodação, esforço) e rubrica versionada. Validar submissão por cálculo independente quando viável ou revisão humana; não confiar em métricas do browser. Testar PID com ganho editável, saturação, anti-windup, perturbação, exportação e persistência. BA16–17 do [contrato de auditoria](BETA1_BACKEND_AUDIT.md).
+

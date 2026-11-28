@@ -16,3 +16,7 @@ Complementa H13/T17; nenhum teste executado nesta etapa. Capturar referência e 
 - UX13: inventário de imagens, SHA256 e caminhos correspondentes no Git antes de implementar telas.
 Divergência relevante exige registro e aprovação. Bugs que bloqueiam jornada, segurança, acesso ou legibilidade impedem release. Revisão visual não substitui testes científicos/RLS.
 
+
+## Gates de fidelidade e regressão
+Aplicar [contrato de fidelidade](VISUAL_FIDELITY_CONTRACT.md), [testes de regressão](VISUAL_REGRESSION_TESTS.md) e [homologação visual](VISUAL_HOMOLOGATION.md). Aprovação humana do dashboard antes de expandir padrão, baseline implementada versionada e ausência de regressões não aprovadas.
+

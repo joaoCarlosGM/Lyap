@@ -36,3 +36,7 @@ Lint/typecheck, unitários, integração local Supabase, E2E Playwright, build e
 
 ## Documentos relacionados
 [Escopo](BETA1_SCOPE.md) · [Roadmap](BETA1_ROADMAP.md) · [Homologação](BETA1_HOMOLOGATION.md)
+
+## Suites adicionais
+[Auditoria backend BA01–BA17](BETA1_BACKEND_AUDIT.md) e [regressão visual](../design/VISUAL_REGRESSION_TESTS.md) complementam T01–22. Testes reais de integração, migração e autorização são gates de mudanças. Resultados não executados não contam como PASS. Sem atualizar baseline ou expectativa para esconder defeito.
+
