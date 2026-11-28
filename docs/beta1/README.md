@@ -14,3 +14,6 @@ Baseline de especificação. Leia na ordem abaixo; nenhuma funcionalidade está 
 - [TEST_PLAN](BETA1_TEST_PLAN.md)
 - [ROADMAP](BETA1_ROADMAP.md)
 - [HOMOLOGATION](BETA1_HOMOLOGATION.md)
+
+## UI/UX
+[Especificações detalhadas e concepts](../design/README.md) · [Aceite visual](../design/BETA1_UI_ACCEPTANCE.md).

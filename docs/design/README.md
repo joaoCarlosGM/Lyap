@@ -7,3 +7,25 @@ Inventário previsto de imagens (arquivos binários ainda não publicados):
 - BRAND-001 logo orbital: referência de marca.
 - EXP-000 infográfico pedagógico inicial; EXP-001/002 home/login iniciais; EXP-003/004 home/login 3D; EXP-005/006 home/login Scrolltide: estudos experimentais, não aprovados. Preservar original da marca, não adotar variações acidentais de logo.
 - Landing/login futuros: narrativa cinematográfica com scroll-driven motion, Three.js/R3F, GSAP/Lenis opcionais, modelo 3D no fundo, fallback estático e prefers-reduced-motion. Sem comprometer desempenho. Não copiar template pago sem licença.
+
+## Especificações UI/UX Beta 1
+
+- [Design System](DESIGN_SYSTEM.md)
+- [Navegação e experiência](UI_UX_GUIDELINES.md)
+- [Componentes](COMPONENT_LIBRARY.md)
+- [Homologação visual](BETA1_UI_ACCEPTANCE.md)
+- [Importação de imagens](CONCEPT_IMPORT.md)
+
+- [UI-001 — Dashboard acadêmico](screens/UI-001_DASHBOARD.md)
+- [UI-002 — Ambiente de estudos](screens/UI-002_LESSON.md)
+- [UI-003 — Mapa de conhecimentos](screens/UI-003_KNOWLEDGE_MAP.md)
+- [UI-004 — Lyap Control](screens/UI-004_CONTROL_LAB.md)
+- [UI-005 — Lyap Studio](screens/UI-005_ROBOT_STUDIO.md)
+- [UI-006 — Catálogo](screens/UI-006_CATALOG.md)
+- [UI-007 — Lyap Code](screens/UI-007_CODE_LAB.md)
+- [UI-008 — Lyap Math](screens/UI-008_MATH_LAB.md)
+- [UI-009 — Administração acadêmica](screens/UI-009_ADMIN_DASHBOARD.md)
+- [UI-010 — Cadastro e edição de curso](screens/UI-010_COURSE_EDITOR.md)
+- [Landing/login experimentais](screens/PUBLIC_AUTH.md)
+- [Telas de apoio](screens/SUPPORTING_SCREENS.md)
+
