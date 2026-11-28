@@ -1,0 +1,9 @@
+# Concept V1.0
+Identidade aprovada: Lyap — Plataforma de Robótica Avançada. Slogan: Dos fundamentos à inteligência. Logo orbital coral/rosa. Dashboard claro, sidebar midnight, cards arredondados, sombras suaves, fontes Inter ou Plus Jakarta Sans, Lucide, gráficos discretos, robôs 3D. Paleta aproximada #111421 #EDECE8 #F7F6F3 #FA795D #ED509E #F7C9C4. Tema escuro opcional nos labs. Contraste e acessibilidade obrigatórios. Números, nomes, planos Pro e conteúdo genérico de imagens são ilustrativos e não requisitos.
+
+Inventário previsto de imagens (arquivos binários ainda não publicados):
+- UI-001 dashboard; UI-002 aula LQR; UI-003 mapa de conhecimentos; UI-004 Control Lab; UI-005 Robot Studio: aprovados como referência interna.
+- UI-006 catálogo; UI-007 Code Lab; UI-008 Math Lab; UI-009 administração; UI-010 cadastro de curso: concepts complementares.
+- BRAND-001 logo orbital: referência de marca.
+- EXP-000 infográfico pedagógico inicial; EXP-001/002 home/login iniciais; EXP-003/004 home/login 3D; EXP-005/006 home/login Scrolltide: estudos experimentais, não aprovados. Preservar original da marca, não adotar variações acidentais de logo.
+- Landing/login futuros: narrativa cinematográfica com scroll-driven motion, Three.js/R3F, GSAP/Lenis opcionais, modelo 3D no fundo, fallback estático e prefers-reduced-motion. Sem comprometer desempenho. Não copiar template pago sem licença.
