@@ -1,6 +1,6 @@
 # UI-008 — Lyap Math
 
-Referência visual: [concept original](../concepts/v1.0/complementary/UI-008-math-lab.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/complementary/UI-008-math-lab.png).
 
 ![Concept Lyap Math](../concepts/v1.0/complementary/UI-008-math-lab.png)
 

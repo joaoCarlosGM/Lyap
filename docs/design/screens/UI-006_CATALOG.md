@@ -1,6 +1,6 @@
 # UI-006 — Catálogo
 
-Referência visual: [concept original](../concepts/v1.0/complementary/UI-006-course-catalog.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/complementary/UI-006-course-catalog.png).
 
 ![Concept Catálogo](../concepts/v1.0/complementary/UI-006-course-catalog.png)
 

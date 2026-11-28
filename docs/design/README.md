@@ -1,7 +1,9 @@
 # Concept V1.0
 Identidade aprovada: Lyap — Plataforma de Robótica Avançada. Slogan: Dos fundamentos à inteligência. Logo orbital coral/rosa. Dashboard claro, sidebar midnight, cards arredondados, sombras suaves, fontes Inter ou Plus Jakarta Sans, Lucide, gráficos discretos, robôs 3D. Paleta aproximada #111421 #EDECE8 #F7F6F3 #FA795D #ED509E #F7C9C4. Tema escuro opcional nos labs. Contraste e acessibilidade obrigatórios. Números, nomes, planos Pro e conteúdo genérico de imagens são ilustrativos e não requisitos.
 
-Inventário previsto de imagens (arquivos binários ainda não publicados):
+## Inventário visual V1.0
+
+Importação B1-00 concluída no repositório com os 18 PNGs originais conferidos pelo manifesto SHA-256. A [galeria de concepts](concepts/v1.0/README.md) exibe os PNGs diretamente no GitHub. Consulte o [manifesto SHA-256](concepts/v1.0/SHA256SUMS.txt) e as [evidências da importação](../beta1/evidence/B1-00-CONCEPTS.md).
 - UI-001 dashboard; UI-002 aula LQR; UI-003 mapa de conhecimentos; UI-004 Control Lab; UI-005 Robot Studio: aprovados como referência interna.
 - UI-006 catálogo; UI-007 Code Lab; UI-008 Math Lab; UI-009 administração; UI-010 cadastro de curso: concepts complementares.
 - BRAND-001 logo orbital: referência de marca.

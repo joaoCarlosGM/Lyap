@@ -1,6 +1,6 @@
 # UI-009 — Administração acadêmica
 
-Referência visual: [concept original](../concepts/v1.0/complementary/UI-009-admin-dashboard.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/complementary/UI-009-admin-dashboard.png).
 
 ![Concept Administração acadêmica](../concepts/v1.0/complementary/UI-009-admin-dashboard.png)
 

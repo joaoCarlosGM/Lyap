@@ -1,6 +1,6 @@
 # UI-003 — Mapa de conhecimentos
 
-Referência visual: [concept original](../concepts/v1.0/approved/UI-003-knowledge-map.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/approved/UI-003-knowledge-map.png).
 
 ![Concept Mapa de conhecimentos](../concepts/v1.0/approved/UI-003-knowledge-map.png)
 

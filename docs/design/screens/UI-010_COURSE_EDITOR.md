@@ -1,6 +1,6 @@
 # UI-010 — Cadastro e edição de curso
 
-Referência visual: [concept original](../concepts/v1.0/complementary/UI-010-course-editor.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/complementary/UI-010-course-editor.png).
 
 ![Concept Cadastro e edição de curso](../concepts/v1.0/complementary/UI-010-course-editor.png)
 

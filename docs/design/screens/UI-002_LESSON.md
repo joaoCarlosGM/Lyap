@@ -1,6 +1,6 @@
 # UI-002 — Ambiente de estudos
 
-Referência visual: [concept original](../concepts/v1.0/approved/UI-002-lesson.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/approved/UI-002-lesson.png).
 
 ![Concept Ambiente de estudos](../concepts/v1.0/approved/UI-002-lesson.png)
 

@@ -1,6 +1,6 @@
 # UI-004 — Lyap Control
 
-Referência visual: [concept original](../concepts/v1.0/approved/UI-004-control-lab.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/approved/UI-004-control-lab.png).
 
 ![Concept Lyap Control](../concepts/v1.0/approved/UI-004-control-lab.png)
 

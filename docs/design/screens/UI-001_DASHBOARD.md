@@ -1,6 +1,6 @@
 # UI-001 — Dashboard acadêmico
 
-Referência visual: [concept original](../concepts/v1.0/approved/UI-001-dashboard.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/approved/UI-001-dashboard.png).
 
 ![Concept Dashboard acadêmico](../concepts/v1.0/approved/UI-001-dashboard.png)
 

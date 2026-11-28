@@ -1,6 +1,6 @@
 # Importação dos concepts originais
 
-O pacote Lyap-concepts-v1.0.zip contém 18 PNGs originais, README e SHA256SUMS.txt, com caminhos relativos à raiz do repositório. O upload binário ainda depende do mantenedor/Codex. Não substituir por imagens geradas novamente.
+O pacote Lyap-concepts-v1.0.zip contém 18 PNGs originais, README e SHA256SUMS.txt, com caminhos relativos à raiz do repositório. O resultado da importação está registrado nas [evidências B1-00](../beta1/evidence/B1-00-CONCEPTS.md). Não substituir por imagens geradas novamente.
 
 1. Verificar git status e branch; preservar mudanças existentes.
 2. Inspecionar ZIP e extrair em diretório temporário; rejeitar caminhos absolutos ou traversal.

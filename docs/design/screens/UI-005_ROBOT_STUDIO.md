@@ -1,6 +1,6 @@
 # UI-005 — Lyap Studio
 
-Referência visual: [concept original](../concepts/v1.0/approved/UI-005-robot-studio.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/approved/UI-005-robot-studio.png).
 
 ![Concept Lyap Studio](../concepts/v1.0/approved/UI-005-robot-studio.png)
 

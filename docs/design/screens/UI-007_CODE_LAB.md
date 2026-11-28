@@ -1,6 +1,6 @@
 # UI-007 — Lyap Code
 
-Referência visual: [concept original](../concepts/v1.0/complementary/UI-007-code-lab.png) (arquivo pendente de importação até confirmação Git).
+Referência visual: [concept original](../concepts/v1.0/complementary/UI-007-code-lab.png).
 
 ![Concept Lyap Code](../concepts/v1.0/complementary/UI-007-code-lab.png)
 
