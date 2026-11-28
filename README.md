@@ -13,3 +13,7 @@ Plataforma aberta de formação, engenharia e pesquisa robótica. Currículo V2.
 - [Roadmap e testes](docs/ROADMAP.md)
 
 Estado: especificação, não aplicação implementada. Formação aberta, sem equivalência oficial com diplomas universitários. GitHub Pages e Supabase são a arquitetura proposta; custo zero é uma meta condicionada às cotas e ao dispositivo.
+
+## Beta 1 — Foundations
+
+[Especificação completa da Beta 1](docs/beta1/README.md): 18 módulos, 4 laboratórios, 4 projetos, administração e tutor IA inicial. Estado: planejamento; implementação e homologação pendentes.
